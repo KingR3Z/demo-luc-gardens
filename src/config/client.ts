@@ -30,8 +30,8 @@ export const client = {
   twitter: "",
 
   // Reviews
-  googleRating: "5.0",
-  reviewCount: "0",
+  googleRating: "5",
+  reviewCount: "4",
 
   // Services
   services: [
@@ -79,9 +79,10 @@ export const client = {
 
   // Reviews — placeholder
   reviews: [
-    { name: "Happy Customer", rating: 5, text: "Excellent work, very professional team. Would highly recommend to anyone looking for quality landscaping.", date: "2025" },
-    { name: "Satisfied Client", rating: 5, text: "Transformed our garden completely. Great communication throughout the project.", date: "2025" },
-    { name: "Local Resident", rating: 5, text: "Reliable, punctual and the finished result exceeded our expectations.", date: "2025" },
+    { name: "Mags L", rating: 5, text: "Luc recently transformed various parts of our garden to create lovely peaceful and hopefully low maintenance spaces. We had dead space where grass never thrived, now replaced with a gorgeous Japanese style water garden, a rejuvenated flower …  ", date: "7 months ago" },
+    { name: "Colin Capelin", rating: 5, text: "Luc is the most knowledgeable designer I have met, helping us with our smallish garden immensely.  He has carefully taken the time to show us seasonal issues, soil type considerations,  colour by month, care and maintenance.  We know he has …  ", date: "4 years ago" },
+    { name: "Joe Sobkowiak", rating: 5, text: "We have just finished our first project with Luc at Worthing Hospital and it has been a pleasure from start to finish. Nothing is too much trouble and Luc is very hands on and helpful. The Electrical spec was great and the ideas worked well. Hope to", date: "4 years ago" },
+    { name: "Joan Taylor-Rowan", rating: 5, text: "Luc designed my first ever garden. Its my perfect garden, like a secret jewel, full of scented plants, climbers and nodding tulips.  He listens and understands what you are after.  Each time I go out there, I feel a sense of joy. ", date: "7 years ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
 
   // SEO
